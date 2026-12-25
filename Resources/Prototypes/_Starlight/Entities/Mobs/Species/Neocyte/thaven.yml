@@ -74,7 +74,7 @@
       jumpsuit:
         sizeMaps:
           32:
-            sprite: _Starlight/Mobs/Species/Thaven/displacement.rsi
+            sprite: _Blimpuf/Mobs/Species/Neocyte/NeoThaven/displacement.rsi
             state: jumpsuit
       head:
         sizeMaps:
@@ -124,11 +124,12 @@
     scale: 1, 1
   - type: Inventory
     templateId: neocyte
+    femaleDisplacements: {}
     displacements:
       jumpsuit:
         sizeMaps:
           32:
-            sprite: _Starlight/Mobs/Species/Thaven/displacement.rsi
+            sprite: _Blimpuf/Mobs/Species/Neocyte/NeoThaven/displacement.rsi
             state: jumpsuit
       head:
         sizeMaps:
