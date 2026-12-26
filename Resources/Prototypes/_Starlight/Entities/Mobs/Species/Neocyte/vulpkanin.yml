@@ -83,7 +83,7 @@
       jumpsuit:
         sizeMaps:
           32:
-            sprite: _Starlight/Mobs/Species/Vulpkanin/displacement.rsi
+            sprite: _Blimpuf/Mobs/Species/Neocyte/NeoVulpkanin/displacement.rsi
             state: jumpsuit
       shoes:
         sizeMaps:
@@ -104,7 +104,7 @@
       jumpsuit:
         sizeMaps:
           32:
-            sprite: _Starlight/Mobs/Species/Vulpkanin/displacement.rsi
+            sprite: _Blimpuf/Mobs/Species/Neocyte/NeoVulpkanin/displacement.rsi
             state: jumpsuit
       shoes:
         sizeMaps:
@@ -210,7 +210,7 @@
       jumpsuit:
         sizeMaps:
           32:
-            sprite: _Starlight/Mobs/Species/Vulpkanin/displacement.rsi
+            sprite: _Blimpuf/Mobs/Species/Neocyte/NeoVulpkanin/displacement.rsi
             state: jumpsuit
       shoes:
         sizeMaps:
@@ -231,7 +231,7 @@
       jumpsuit:
         sizeMaps:
           32:
-            sprite: _Starlight/Mobs/Species/Vulpkanin/displacement.rsi
+            sprite: _Blimpuf/Mobs/Species/Neocyte/NeoVulpkanin/displacement.rsi
             state: jumpsuit
       shoes:
         sizeMaps:
