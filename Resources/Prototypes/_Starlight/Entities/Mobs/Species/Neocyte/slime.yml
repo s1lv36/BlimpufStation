@@ -124,12 +124,12 @@
     maxSaturation: 15
   - type: Inventory
     templateId: neocyte
-    femaleDisplacements:
+    displacements:
       jumpsuit:
         sizeMaps:
           32:
-            sprite: Mobs/Species/Human/displacement.rsi
-            state: jumpsuit-female
+            sprite: _Blimpuf/Mobs/Species/Neocyte/NeoSlime/displacement.rsi
+            state: jumpsuit
   - type: ShowThirstIcons
   - type: SolutionScanner
   - type: Wagging
@@ -143,9 +143,10 @@
     species: NeoSlimePerson
   - type: Inventory
     templateId: neocyte
-    femaleDisplacements:
+    femaleDisplacements: {}
+    displacements:
       jumpsuit:
         sizeMaps:
           32:
-            sprite: Mobs/Species/Human/displacement.rsi
-            state: jumpsuit-female
+            sprite: _Blimpuf/Mobs/Species/Neocyte/NeoSlime/displacement.rsi
+            state: jumpsuit
